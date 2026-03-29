@@ -1,0 +1,8 @@
+1- User: { name: 'Rahma', age: 22 }
+2- Profile: { username: 'rahma123', email: 'rahma@gmail.com' }
+3- Red color: #FF0000
+4- PersonPreview: { name: 'Rahma', email: 'rahma@gmail.com' }
+5- PersonWithoutAge: { name: 'Rahma', email: 'rahma@gmail.com' }
+6- WithoutYellow: red
+7- OnlyRedBlue: blue
+8- OnlyString: Hello
